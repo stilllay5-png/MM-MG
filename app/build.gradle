@@ -7,7 +7,7 @@ android {
     compileSdk 34
 
     defaultConfig {
-        applicationId "com.novelflow.studio.v2"
+        applicationId "com.novelflow.studio.v3"
         minSdk 24
         targetSdk 34
         versionCode 1
